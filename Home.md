@@ -31,22 +31,22 @@ When there has not been an input to the unit, either from buttons or sensor, the
 ### Tank Full ###
 When the Tank is full the level sensor input should be low. The relay will be switched off. The Standby screen will look like this:
 
-http://wiki.pump-input-logger.googlecode.com/git/standby_full.JPG
+![](https://raw.githubusercontent.com/wiki/JanusErasmus/pump-input-logger/standby_full.JPG)
 
 ### Tank Low, within pump frame ###
 When the Tank is lower than full, lets name it low, and the current time is within the pump frame. The Standby screen will look like this:
 
-http://wiki.pump-input-logger.googlecode.com/git/standby_on.JPG
+![](https://raw.githubusercontent.com/wiki/JanusErasmus/pump-input-logger/standby_on.JPG)
 
 ### Tank Low, pump Resting ###
 When the Tank is low and the pump has been running longer than the UP time. The Standby screen will look like this:
 
-http://wiki.pump-input-logger.googlecode.com/git/standby_resting.JPG
+![](https://raw.githubusercontent.com/wiki/JanusErasmus/pump-input-logger/standby_resting.JPG)
 
 ### Tank Low, pump Disabled ###
 When the Tank is low and the current time is NOT within the pump frame. The Standby screen will look like this:
 
-http://wiki.pump-input-logger.googlecode.com/git/standby_disabled.JPG
+![](https://raw.githubusercontent.com/wiki/JanusErasmus/pump-input-logger/standby_disabled.JPG)
 
 ## LCD Menu ##
 The variables for the pump and current time can be configured through the Menu of the unit.
@@ -57,4 +57,4 @@ The variables for the pump and current time can be configured through the Menu o
 Pressing Enter from the Standby menu opens the Main Menu. The menus are then navigated with the buttons.
 Here is a drawing for the different menus available:
 
-http://wiki.pump-input-logger.googlecode.com/git/lcdMenu.JPG
+![](https://raw.githubusercontent.com/wiki/JanusErasmus/pump-input-logger/lcdMenu.JPG)
